@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Artha Siddhi does not work, or shows a wrong figure.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling me. This is a one-person project, so a reply can take a few days.
+
+        Do not put names, account numbers or real amounts in this report. Describe what you saw, or use made-up numbers.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What did you do, and what did the app show?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: You can find it in Settings, under About.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Mac, Apple silicon
+        - Mac, Intel
+        - Windows 11
+        - Windows 10
+        - Something else
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed names, account numbers and amounts from everything I wrote or attached.
+          required: true
