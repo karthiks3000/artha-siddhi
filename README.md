@@ -4,7 +4,7 @@
 
 # Artha Siddhi
 
-*Wealth, fulfilled.* Artha means wealth and purpose. Siddhi means accomplishment.
+*Attaining material wellbeing.* Artha means wealth and purpose. Siddhi means accomplishment.
 
 Artha Siddhi is a free desktop app for Mac and Windows. You drop in the files your bank lets you download, and it shows where your money goes. It runs on your computer and keeps your data in a file there.
 
